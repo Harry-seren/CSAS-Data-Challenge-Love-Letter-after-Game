@@ -1,0 +1,16 @@
+/data/
+/outputs/
+/work/
+/.venv/
+.env
+.env.*
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.npz
+*.gz
+*.csv
+*.parquet
+*.jsonl
+*.zip
+*.part

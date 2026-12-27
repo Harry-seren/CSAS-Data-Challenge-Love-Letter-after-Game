@@ -1,0 +1,29 @@
+{
+  "press_types": [
+    "pressing",
+    "pressure",
+    "counter_press",
+    "recovery_press"
+  ],
+  "phases": [
+    "build_up",
+    "create"
+  ],
+  "fps": 10,
+  "lag_s": 0.5,
+  "lags_checked_s": [
+    0.5,
+    1.0
+  ],
+  "double_radius_m": 4.0,
+  "lane_half_width_m": 1.5,
+  "lane_end_ignored": 0.1,
+  "option_range_m": 30.0,
+  "escape_radius_m": 10.0,
+  "regain_window_s": 5,
+  "value_window_s": 10,
+  "split": [
+    0.375,
+    0.5
+  ]
+}
